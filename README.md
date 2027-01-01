@@ -6,8 +6,7 @@ cell line, predict how the expression of 500 scored genes changes — using meas
 the *same* knockdown in *other* cell lines.
 
 **Final score: 0.66738** mean per-entry Pearson correlation on the public leaderboard, from
-**0.43826** for the provided baseline. 18 of the 20 teams finished between 0.633 and 0.675;
-the top entry was 0.67491.
+**0.43826** for the provided baseline.
 
 The interesting part of this repository is not the score. It is the measurement discipline:
 a frozen, test-shaped cross-validation protocol, paired gene-level bootstrap standard errors

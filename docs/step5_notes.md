@@ -93,14 +93,14 @@ Forward selection over all 30 available components, cross-fitted by gene, stops 
 (`mlp_ens_3d_dd`, `gkrr_corr`, `sub2_transfer_knn`, `xfer_k`, `mkrr_a`, `tensor_a`) for 0.6673 — so the
 large stack is not carrying dead weight, and a six-component version costs only 0.0015.
 
-## 6. On the gap to the leaderboard
+## 6. On selecting by the public score
 
-The public leaderboard's top is 0.688 and we are at 0.666. Part of that gap is not model quality. The
-public half has about 1,639 entries and the per-entry score has a standard deviation near 0.25, so one
-submission's public score differs from its private score by about 0.01 (`PROTOCOL.md` records the same
-figure). A team that uploads 40 submissions and keeps the best *on the public leaderboard* collects a
-large part of that noise; the leaders have 13 to 43 entries each. Our selection is made on the
-cross-validated score, which is what the private half will measure.
+Part of any gap between two submissions' public scores is not model quality. The public half has about
+1,639 entries and the per-entry score has a standard deviation near 0.25, so one submission's public
+score differs from its private score by about 0.01 (`PROTOCOL.md` records the same figure). Uploading
+many submissions and keeping whichever scored best *on the public leaderboard* therefore collects a
+large part of that noise rather than a better model. Our selection is made on the cross-validated
+score, which is what the private half will measure.
 
 ## 7. Step 5b: four more ideas, measured (2026-12-18)
 

@@ -12,7 +12,7 @@
 
 - Blend of sub 2 and the Assignment 3 MLP averaged over 3 seeds; rows standardised, 0.4 × sub 2 + 0.6 × MLP (`python -m src.blend --mlp a3_mlp_avg3 --name blend_sub2_a3mlp_avg3`).
 - CV 0.6533 (+0.0270 ± 0.0018 vs sub 2), val 0.6358.
-- Validation score (public score on kaggle) : 0.65194 (submitted 2026-12-06; rank 12)
+- Validation score (public score on kaggle) : 0.65194 (submitted 2026-12-06)
 
 
 ## Submission 4

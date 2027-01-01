@@ -133,7 +133,7 @@ The weight is validated by cross-fitting over gene-grouped splits (`src/blend.py
     - cross-fitted Δ > 2 SE overall;
     - positive on each repeat;
     - the repeat-0 weight beats sub 2 by > 2 SE on repeat 1 (+0.0279 ± 0.0028).
-- **CV:** 0.6533 (rep0 0.6611, rep1 0.6454). Val: 0.6358. Public: 0.65194 (submitted 2026-12-06, rank 12; CV − public = +0.0014).
+- **CV:** 0.6533 (rep0 0.6611, rep1 0.6454). Val: 0.6358. Public: 0.65194 (submitted 2026-12-06; CV − public = +0.0014).
   - Blend − sub 2: +0.0270 ± 0.0018 (rep0 +0.0264, rep1 +0.0275; val +0.0251).
   - Blend − MLP avg3: +0.0124 ± 0.0012.
   - Blend − single-seed blend: +0.0072 ± 0.0008.

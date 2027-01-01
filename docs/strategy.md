@@ -1,6 +1,6 @@
 # Strategy: INF8245AE Knockdown Responses
 
-Written 2026-12-06 from the competition files, Assignment 3, our two submissions, the leaderboard and the course lectures (L1–L10). Numbers marked *measured* were computed on the data; *estimates* are judgement and must be checked in CV.
+Written 2026-12-06 from the competition files, Assignment 3, our two submissions and the course lectures (L1–L10). Numbers marked *measured* were computed on the data; *estimates* are judgement and must be checked in CV.
 
 ---
 
@@ -8,17 +8,14 @@ Written 2026-12-06 from the competition files, Assignment 3, our two submissions
 
 | | Score |
 |---|---|
-| Best team (public) | 0.67491 |
-| 10th place | 0.65607 |
-| Us, submission 5 (CV 0.6632, not uploaded yet) | – |
-| **Us (submission 4)** | **0.65984** |
-| Us, submission 3 (rank 12) | 0.65194 |
-| Us before step 2 (rank 19/20) | 0.62539 |
+| Submission 5 (CV 0.6632, not uploaded yet) | – |
+| **Submission 4** | **0.65984** |
+| Submission 3 | 0.65194 |
+| Before step 2 | 0.62539 |
 | Sample submission (baseline) | 0.43826 |
 
-- Performance grade = (ours − baseline) / (best − baseline) ≈ **93.6%** now with submission 4 (90.3% with submission 3, 79% before step 2). Each +0.01 is worth ≈ +4 points of that percentage. Reaching 0.655 ≈ 92%, 0.665 ≈ 96%.
-- 18 of 20 teams are between 0.633 and 0.675. The gap to the top is now ≈ 0.023 (it was ≈ 0.05 before step 2). Each further +0.01 is harder to get.
-- Public vs private halves differ by ≈ 0.01 from which genes they contain (*measured*). Ranks inside the 0.65–0.675 pack will reshuffle on private. Robust CV matters more than the public score.
+- Each further +0.01 is harder to get than the last: the structure that was easy to exploit was already taken by step 2.
+- Public vs private halves differ by ≈ 0.01 from which genes they contain (*measured*), so two submissions within about 0.02 of each other are not separable on the public half. Robust CV matters more than the public score.
 
 ## 2. What the problem really is
 
@@ -113,7 +110,7 @@ Ordered by expected gain per hour. Each says why it should help, how to test it,
 - Build a matrix genes × (line × measured gene), with missing blocks for unmeasured (line, gene) cells. Fill it by iterative truncated SVD (soft-impute: impute, SVD, reconstruct, repeat). This uses donors and in-line similarity *jointly*, which neither of our models does.
 - Diverse from everything else → valuable in the stack. *Original.*
 
-**2.4 Stacking meta-model.** Per-target-line linear meta-model (non-negative weights, ridge) on standardised OOF predictions. Optionally gate the weights by features such as donor count, donor n_cells, target-line, response norm of the donor mean (L9 "Stacking"; this is the top-2 team's hint). Fit only on OOF (L9: in-sample predictions overweight overfit models).
+**2.4 Stacking meta-model.** Per-target-line linear meta-model (non-negative weights, ridge) on standardised OOF predictions. Optionally gate the weights by features such as donor count, donor n_cells, target-line, response norm of the donor mean (L9 "Stacking"). Fit only on OOF (L9: in-sample predictions overweight overfit models).
 
 ### Tier 3: only if time remains
 - **3.1 XGBoost long format** (A3, 0.544): weak alone, but different errors; include in the stack only if it adds OOF gain.
@@ -131,7 +128,7 @@ Ordered by expected gain per hour. Each says why it should help, how to test it,
 
 ## 6. Plan
 
-Revised 2026-12-06 after step 2 (public 0.65194, rank 12). Lessons: (1) the seed-averaged MLP is now the strongest single model (CV 0.6409 vs sub 2 0.6263) and is still the basic A3 version, so it has the most headroom; (2) single-seed MLP noise (CV range 0.0047 over 3 seeds) is larger than most gains we will test; (3) averaging 3 seeds alone gave +0.020, and the seed-scaling curve is predicted in step 3a (1/N variance model) and will be measured there. Sub 2 now carries only 0.4 of the blend, so its tuning is a side task.
+Revised 2026-12-06 after step 2 (public 0.65194). Lessons: (1) the seed-averaged MLP is now the strongest single model (CV 0.6409 vs sub 2 0.6263) and is still the basic A3 version, so it has the most headroom; (2) single-seed MLP noise (CV range 0.0047 over 3 seeds) is larger than most gains we will test; (3) averaging 3 seeds alone gave +0.020, and the seed-scaling curve is predicted in step 3a (1/N variance model) and will be measured there. Sub 2 now carries only 0.4 of the blend, so its tuning is a side task.
 
 | Step | Deliverable | Effort |
 |---|---|---|

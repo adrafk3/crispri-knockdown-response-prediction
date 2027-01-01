@@ -1,7 +1,7 @@
 # Step 4 — new families and stacking (2026-12-18)
 
 Everything below uses the frozen folds `cv/folds.csv` (hash 7a38ded18b), the competition metric, and the
-team's working rules. The step-3 pipeline was rebuilt from scratch in this session and reproduces its
+the working rules in PROTOCOL.md. The step-3 pipeline was rebuilt from scratch in this session and reproduces its
 published numbers, so every comparison here is on the same rows:
 
 | rebuilt | CV | previously logged | val |
@@ -39,7 +39,7 @@ Measured on the frozen folds:
 
 | model | CV | val |
 |---|---|---|
-| `sub2_transfer_knn` (the team's previous best single model) | 0.6263 | 0.6107 |
+| `sub2_transfer_knn` (the previous best single model) | 0.6263 | 0.6107 |
 | `krr_a` — in-line only (`beta = 0`) | 0.6365 | 0.6188 |
 | **`gkrr_a` — with line coupling (`beta = 0.3`)** | **0.6491** | **0.6322** |
 

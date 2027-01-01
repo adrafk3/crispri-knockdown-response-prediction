@@ -163,7 +163,10 @@ Everything was trained on a laptop CPU (Apple M5, 16 GB, no CUDA). One MLP fold 
 shaped the work: roughly three ideas could be tested per day, which is a strong argument for
 measuring carefully rather than searching broadly.
 
-## Licence
+## Reuse
 
-Code: MIT, see [LICENSE](LICENSE). The competition dataset is not included and is not covered
-by it.
+No licence is granted. This code is published to be read, not reused: under default copyright
+it is all rights reserved. Get in touch if you want to do something with it.
+
+The competition dataset is not in this repository and is not mine to license in any case — it
+is distributed under CC BY-NC-SA 4.0 for course use only.

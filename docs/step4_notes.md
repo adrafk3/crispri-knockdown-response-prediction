@@ -1,7 +1,7 @@
 # Step 4 — new families and stacking (2026-12-18)
 
 Everything below uses the frozen folds `cv/folds.csv` (hash 7a38ded18b), the competition metric, and the
-the working rules in PROTOCOL.md. The step-3 pipeline was rebuilt from scratch in this session and reproduces its
+working rules in PROTOCOL.md. The step-3 pipeline was rebuilt from scratch in this session and reproduces its
 published numbers, so every comparison here is on the same rows:
 
 | rebuilt | CV | previously logged | val |

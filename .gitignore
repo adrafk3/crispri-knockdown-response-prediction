@@ -1,0 +1,16 @@
+# The competition dataset is not redistributable (CC BY-NC-SA 4.0, course use only)
+data/
+
+# Derived artefacts: out-of-fold and test predictions, caches, written submissions
+preds/
+cache/
+submissions/*.csv
+*.npy
+*.npz
+*.parquet
+
+# Environment
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
